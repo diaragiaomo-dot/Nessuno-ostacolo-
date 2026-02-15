@@ -1,0 +1,7 @@
+{
+  "name": "Nessun Ostacolo - Associazione Inclusiva",
+  "description": "Un portale dedicato all'inclusione, al supporto e alla valorizzazione delle persone con disabilità, con assistenza AI integrata e strumenti di accessibilità avanzati.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
